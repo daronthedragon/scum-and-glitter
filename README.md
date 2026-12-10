@@ -14,6 +14,27 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 ---
 
+## Updates
+
+Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
+
+### v0.2.0 · 10 December 2026 · "Find your way"
+- **Objective marker.** A gold diamond always points to your next goal: this zone's warden while it lives (in red), then the way onward. It shows the distance and whether the goal is above or below you, and rides the screen edge when the goal is off screen.
+- **Guide trail (H).** Press H for a trail of glowing motes that flows from you toward the goal along the floor. It also appears by itself for a few seconds when you arrive in a zone, wake at a shrine or kill a warden.
+- **Shading overhaul.** Surfaces now show their shape: faces turned to the sun are lit and faces turned away fall into shade, corners and contact points get soft ambient occlusion, and sunlight caustics ripple across shallow, sunlit floors.
+- New options: the objective marker (always / only with H / off) under the tips settings, and the guide key is rebindable.
+
+| Before | After |
+|---|---|
+| ![Before the shading update](media/update-0.2.0-before.png) | ![After the shading update](media/update-0.2.0-after.png) |
+
+![The guide trail and objective marker](media/update-0.2.0-guide.png)
+
+### v0.1.0 · 25 November 2026 · "Glowsap"
+- **The Glowsap Vial**, a souls-style healing flask (G): 3 sips to start, refilled at glowstick shrines, +1 sip from every warden's shard, stronger with Glow Cores.
+- **Difficulty rebalance.** An easier first warden (the Ravener); ordinary creatures are tougher, hit harder and are bodily bigger.
+- First public showcase.
+
 ## About
 
 You hatch in the scum of a park pond under a freeway: a speck with a tail, at the very bottom of the food chain. Beetles hunt you. Fish hunt the beetles. Herons hunt everything. Above the surface, the Hands Above drop baited hooks, sweep nets through the reeds and rain their trash into the water.
@@ -57,6 +78,7 @@ So you scavenge. A bottle cap becomes a helmet. A soda can becomes a shell. A ta
 | Interact / eat | R |
 | Drink from the Glowsap Vial | G |
 | Equipment | I |
+| Show the way (guide trail) | H |
 | Big map / journal | N / L |
 
 Everything can be rebound under **Controls & camera**. A gamepad works too.

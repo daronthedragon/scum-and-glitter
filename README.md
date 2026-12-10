@@ -6,7 +6,7 @@
 
 An isometric, dithered souls-like where you hatch as a tadpole at the bottom of a drowned San Francisco pond and eat your way up a living food chain.
 
-### [▶ Play in your browser](https://bottomfeeder.vercel.app) · [⬇ Download for Windows](https://github.com/daronthedragon/scum-and-glitter/releases/latest)
+### [▶ Play in your browser](https://bottomfeeder.vercel.app) · [⬇ Download for Windows](https://github.com/daronthedragon/scum-and-glitter/releases)
 
 ![SCUM & GLITTER trailer clip](media/reel.gif)
 

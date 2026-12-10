@@ -10,7 +10,7 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 [![Watch the trailer](media/trailer-thumb.jpg)](https://daronthedragon.github.io/scum-and-glitter/)
 
-**[▶ Watch the 52-second trailer](https://daronthedragon.github.io/scum-and-glitter/)** · [download the trailer (mp4)](media/trailer.mp4)
+**[▶ Watch the 59-second trailer](https://daronthedragon.github.io/scum-and-glitter/)** · [download the trailer (mp4)](media/trailer.mp4)
 
 ![Gameplay teaser](media/teaser.gif)
 

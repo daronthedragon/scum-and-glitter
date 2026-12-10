@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCUM &amp; GLITTER</title>
+<meta name="description" content="An isometric, dithered souls-like: hatch as a tadpole in a drowned San Francisco pond and eat your way up a living food chain.">
+<meta property="og:title" content="SCUM &amp; GLITTER">
+<meta property="og:description" content="Everything down here is hungry. So are you.">
+<meta property="og:image" content="media/trailer-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&family=Cormorant+Garamond:ital@1&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #07090a; --ink: #f4e6b0; --dim: #9ab08a; --gold: #ffe08a; --panel: #10140f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'VT323', monospace; font-size: 22px; line-height: 1.35; }
+  body::before { content: ''; position: fixed; inset: 0; pointer-events: none; opacity: .07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='1' height='1' fill='%23fff'/%3E%3Crect x='2' y='2' width='1' height='1' fill='%23fff'/%3E%3C/svg%3E"); }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-family: 'Silkscreen', monospace; font-weight: 700; font-size: clamp(38px, 8vw, 84px); letter-spacing: .06em; margin: 0; text-align: center; text-shadow: 0 4px 0 #3a2a10, 0 0 30px #c8a04055; }
+  .tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(20px, 3vw, 30px); color: #cfd8c0; text-align: center; margin: 10px 0 28px; }
+  video { width: 100%; display: block; border: 2px solid #2a3324; background: #000; image-rendering: pixelated; }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 28px 0 8px; }
+  .btn { font-family: 'Silkscreen', monospace; font-size: 16px; letter-spacing: .12em; text-decoration: none; color: var(--bg); background: var(--gold); padding: 14px 22px; border: 2px solid var(--gold); box-shadow: 4px 4px 0 #3a2a10; }
+  .btn.alt { background: transparent; color: var(--gold); }
+  .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #3a2a10; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 40px; }
+  .grid div { background: var(--panel); border: 1px solid #222a1e; padding: 14px 16px; }
+  .grid b { font-family: 'Silkscreen', monospace; font-size: 14px; letter-spacing: .1em; color: var(--gold); display: block; margin-bottom: 4px; }
+  footer { text-align: center; color: var(--dim); font-size: 18px; margin-top: 48px; }
+  footer a { color: var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>SCUM &amp; GLITTER</h1>
+  <p class="tag">Everything down here is hungry. So are you.</p>
+  <video controls playsinline preload="metadata" poster="media/trailer-poster.jpg">
+    <source src="media/trailer.mp4" type="video/mp4">
+  </video>
+  <div class="cta">
+    <a class="btn" href="https://bottomfeeder.vercel.app">▶ Play in your browser</a>
+    <a class="btn alt" href="https://github.com/daronthedragon/scum-and-glitter/releases">⬇ Windows demo</a>
+    <a class="btn alt" href="https://github.com/daronthedragon/scum-and-glitter#updates">Updates</a>
+  </div>
+  <div class="grid">
+    <div><b>EAT OR BE EATEN</b>A living food chain where every creature hunts, flees and scavenges on its own.</div>
+    <div><b>EVOLVE THROUGH THE STORY</b>Hatchling to tadpole to frog, and every stage flips who hunts whom.</div>
+    <div><b>SOULS-LIKE COMBAT</b>Bite, parry, dodge and whip a snagged fishing line. Wardens guard every zone.</div>
+    <div><b>THE GLOWSAP VIAL</b>A healing flask you refill at glowstick shrines and strengthen as you go.</div>
+    <div><b>A DROWNED CITY</b>Storm drains, a koi temple, the treatment plant and the open bay.</div>
+    <div><b>FIND YOUR WAY</b>An objective marker and a guide trail (H) always point onward.</div>
+  </div>
+  <footer>© 2026 daronthedragon · all rights reserved · <a href="https://github.com/daronthedragon/scum-and-glitter">GitHub</a></footer>
+</main>
+</body>
+</html>

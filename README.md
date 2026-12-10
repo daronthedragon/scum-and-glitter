@@ -8,7 +8,11 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 ### [▶ Play in your browser](https://bottomfeeder.vercel.app) · [⬇ Download for Windows](https://github.com/daronthedragon/scum-and-glitter/releases)
 
-![SCUM & GLITTER trailer clip](media/reel.gif)
+[![Watch the trailer](media/trailer-thumb.jpg)](https://daronthedragon.github.io/scum-and-glitter/)
+
+**[▶ Watch the 52-second trailer](https://daronthedragon.github.io/scum-and-glitter/)** · [download the trailer (mp4)](media/trailer.mp4)
+
+![Gameplay teaser](media/teaser.gif)
 
 </div>
 
@@ -58,7 +62,7 @@ So you scavenge. A bottle cap becomes a helmet. A soda can becomes a shell. A ta
 
 | | |
 |---|---|
-| ![Lily pads](media/lilypads.png) | ![Koi temple](media/koi.png) |
+| ![Lily pads](media/lilypads.png) | ![The koi of the temple garden](media/koi.png) |
 | ![Duck Pond gameplay](media/gameplay-duckpond.png) | ![Koi temple gameplay](media/gameplay-koitemple.png) |
 
 ![The Shore](media/shore.png)

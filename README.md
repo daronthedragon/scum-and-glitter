@@ -22,6 +22,17 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
 
+### v0.3.0 · 10 December 2026 · "Teeth & Trash"
+- **25 new items.** 15 pieces of gear with real effects, many worn visibly: a cracked phone screen that reflects the first hit after each rest, a vape coil that leaves a burning trail when you dodge, a lucky scratch ticket, a chopstick that crits every third hit, a swollen battery that discharges around you. Plus 6 throwables and consumables (ink bomb, soda grenade, bait lure, energy shot, glue dot, hot sauce) and 4 key items that open a locker, a buried cache, a Storm Drain shortcut and Haggle's new VIP row. Found in caches, on elites, behind puzzles, as second warden drops and on Haggle's cart.
+- **Spawn animations.** Creatures now arrive the way they live: bottom-dwellers erupt from the silt, swimmers resolve out of the murk, larvae hatch from sacs, surface bugs splash down, land crawlers squeeze up out of the bank, and elites get a telegraphed entrance. Nothing can bite you or be hurt until it has fully arrived. Eaten corpses now sink into the silt.
+- **Skilling overhaul.** A fifth stat, **Guile** (line damage, parry window, riposte, reel), and souls-style soft caps on every stat so four real builds work: bite, line, evasive and tank. The shrine shows exactly what the next point changes, now ▸ after.
+- **A fairer game loop.** Eating pays per zone, so you reach each warden at about the level it's tuned for instead of out-levelling the early game. A new level-cost curve, a "▲ LEVEL UP" cue on your Glitter jar, a progress bar at shrines, and a "+N recovered" beat when you get your Glitter back. Die in a boss fight and your Glitter waits at the arena entrance, not mid-arena.
+- **A reworked intro ending.** The fishermen are now seen the way a tadpole would see them: straight up through Snell's window, a rippling oval of dusk sky in the dark water, with two anglers on a dock, their rods bending as your brother is hauled out. The trippy eye, the hand of light and the kaleidoscope burst are gone; the hook and the snapped line land as a hard, grounded beat.
+![The reworked intro: the anglers seen up through the water](media/update-0.3.0-intro.png)
+
+- **Harder to copy.** The game's code is now obfuscated in both the browser build and the Windows build, the desktop app is locked against being run or inspected outside itself, and the installer shows a license agreement.
+- **A real difficulty curve.** Every zone is now a step up from the last, ordinary creatures stay dangerous late in the game, new ranged enemies join the Fogline and the Bay Shore, elites take a fair 26 to 34 hits, and NG+ bosses scale more gently.
+
 ### v0.2.0 · 10 December 2026 · "Find your way"
 - **Objective marker.** A gold diamond always points to your next goal: this zone's warden while it lives (in red), then the way onward. It shows the distance and whether the goal is above or below you, and rides the screen edge when the goal is off screen.
 - **Guide trail (H).** Press H for a trail of glowing motes that flows from you toward the goal along the floor. It also appears by itself for a few seconds when you arrive in a zone, wake at a shrine or kill a warden.

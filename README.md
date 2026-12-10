@@ -22,6 +22,14 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
 
+### v0.5.0 · 11 December 2026 · "Sound & Fury"
+- **A real score.** Every zone has its own music: glass bells in the pond, a phrygian drain with pipe knocks, a music box in the Sump, koto in the koi temple, banjo in Mission Creek, piano and surf on the shore. Layers rise as hunters close in and fall away when you are safe; bosses get their own themes, ascended wardens a shimmering extra layer, and world events, recovered Glitter and quest choices get stings. New sounds for status effects, the flask, the forge, posture breaks and creature tells, and a cleaner mix.
+- **Sharper visuals.** Creatures and wardens flash white when struck; burn, poison, rot and glue show on your own body; you breathe when idle; and particles are now crisp pixel shapes instead of dithered fuzz.
+- **Landmarks and set pieces.** A capsized swan boat that rolls, a culvert roof that caves in, a seven-cart price tower that avalanches, a flooded escalator that lurches into motion, a clarifier rake that speeds up when the siren goes, a drowned houseboat, a bell buoy, and more, each with a cache. Service-hatch shortcuts loop back to shrines.
+- **A new secret zone: the Night Tank.** The back of a drowned aquarium behind a cracked pane in the Koi Temple: lit viewing windows, red exit signs, and Old Spot, a leopard shark that guards a new trinket.
+- **A smoother first hour.** One-time tips for every new system at the right moment, a HUD that no longer overlaps itself, a tidier pause menu with the Log and "Show the way", arrow-key and controller navigation in every menu, a shrine that fits on screen, and new UI that follows the text-size setting.
+- **Fixes.** The guide trail and the charm recharge after waking at a shrine now work, and several tests that sometimes failed under load are now reliable.
+
 ### v0.4.0 · 10 December 2026 · "Deep Water"
 - **Crafting.** Old Ferrule's forge now has Reinforce, Infuse and Craft tabs: upgrade gear to +5 with a clear before-and-after card, give a piece one of four infusions (Barbed for bleed, Rusted for poise damage, Glowing for more Glitter, Brined for resistances) that changes its name and its worn colour, and craft from recipes and a scrap bin. Ten materials, four of them rare catalysts that drop from creatures by type.
 - **Deeper combat.** About thirty species now fight with movesets: quick jabs, lunges, sweeps, ranged spit and slams, with colour-coded tells (red means don't parry, dodge) and combos and feints on elites and late-zone enemies. New status effects: poison, burn (put it out by diving), rot (halves healing) and glue. Break a creature's posture to open a critical window, and hold heavy to use your tail gear's special move.

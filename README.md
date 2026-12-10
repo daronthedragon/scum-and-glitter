@@ -22,6 +22,13 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
 
+### v0.6.0 · 11 December 2026 · "Teeth That Think"
+- **Smarter creatures.** Packs share aggro, spread out to flank you and take turns attacking; schools scatter and regroup; ambushers wait in cover (watch for the bubbles); hurt hunters retreat to heal and come back angry; predators hesitate when you've grown big enough to be a fight, and bolt if you call their bluff; territorial creatures puff up before they strike; scavengers steal fresh kills. Every creature now pauses and glints when it first notices you, so nothing hits you without a tell.
+- **Better boss fights.** The Clog rears and slams if you hug it and gets a real phase-two beat; Mother Claw's flurry has a wind-up; the Third Rail always bites back while it glows, so you can learn it; Spin Cycle's strands shove instead of hurt; Old Spot can actually be hit now; and saving mid-choice at the Grey Mass no longer pays out its rewards.
+- **Moodier zones.** Two-tone colour across the pond, drain, sump, cart graveyard, plant, creek, bay and secret zones: cool shadows under warm light (or the reverse), with rust, sodium, neon and alarm colours showing where they belong, and lifted darks so nothing is crushed to black.
+- **Faster rendering.** 10 to 31 percent less render work per frame with an identical picture on High, and real Low / Medium / High presets with an automatic pick for your machine on first run.
+- **Fixes.** Resting works next to grazeable algae, quick shortcuts work next to loot, cutscenes can no longer leave the game in slow motion, and more (see the release notes).
+
 ### v0.5.0 · 11 December 2026 · "Sound & Fury"
 - **A real score.** Every zone has its own music: glass bells in the pond, a phrygian drain with pipe knocks, a music box in the Sump, koto in the koi temple, banjo in Mission Creek, piano and surf on the shore. Layers rise as hunters close in and fall away when you are safe; bosses get their own themes, ascended wardens a shimmering extra layer, and world events, recovered Glitter and quest choices get stings. New sounds for status effects, the flask, the forge, posture breaks and creature tells, and a cleaner mix.
 - **Sharper visuals.** Creatures and wardens flash white when struck; burn, poison, rot and glue show on your own body; you breathe when idle; and particles are now crisp pixel shapes instead of dithered fuzz.

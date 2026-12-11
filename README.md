@@ -22,6 +22,15 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 
 Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
 
+### v0.9.0 · 11 December 2026 · "Smooth Water"
+- **The same game at any refresh rate.** Movement, dodges and hit-stop now play out identically at 30, 60, 144 or 165 Hz, and on uneven frame times. Your facing, the fishing line and spit globs are drawn smoothly between simulation steps instead of stepping at 60 Hz, and the camera follows the same curve at any frame rate. Turning jitter on high-refresh screens is 20 to 35 times lower.
+- **Faster respawns.** Death to control went from about 4 seconds to under 2, and you can press any key after 0.7 s to skip the death screen.
+- **Smoother zone travel.** First trips into a new zone now load in stages with frames drawn in between, so the freezes are shorter and rarer (a first trip to the Storm Drain now takes about 2 s with no freeze longer than a third of a second; longest freezes are down by about a third on the same machine). Return trips stay near-instant.
+- **Fewer shader hitches.** Shadow shaders now finish warming up behind the loading screen (the Storm Drain had 16 compiling mid-play), and new shaders no longer stall the GPU with error checks on their first draw. The worst first-draw hitch fell from 230 ms to under 80 ms.
+- **Adaptive quality** (Options → Graphics, on by default). If your PC can't hold 60 fps, the game quietly drops the costliest effects first (bloom, light shafts, ambient occlusion, shadow detail), then resolution in whole steps that keep the dither crisp, and brings them back when there's headroom. If you've set your own resolution, it's left alone.
+- **Less garbage-collector stutter** in busy fights, from leaner creature steering, neighbour searches, audio and HUD updates.
+- **Balance.** The Gilded One's health is trimmed slightly to fit the new warden norm.
+
 ### v0.8.0 · 11 December 2026 · "The Codex"
 - **The Codex (B, or from the pause menu).** Every creature you've met, with a slowly turning dithered preview of its own model, where it lives, what it eats and what eats it, when it's awake, and its lore; study one (kill or eat it) to unlock its flesh, moves and afflictions. Plus every item you've found, every warden you've felled (and ascended), and every lore page and revelation, each with a completion counter. It carries into New Game+.
 - **Wardens that hold their ground.** Bosses are now tuned for the level you'll actually be when you reach them, with your gear and heavy attacks counted. Mid-game wardens like the Moulting and Mother Claw hit harder, follow up faster and escalate in their second phase; the first warden, the Ravener, stays on the gentle side.

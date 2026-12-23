@@ -4,9 +4,13 @@
 
 **Everything down here is hungry. So are you.**
 
-An isometric, dithered souls-like where you hatch as a tadpole at the bottom of a drowned San Francisco pond and eat your way up a living food chain.
+A third-person, dithered souls-like where you hatch as a tadpole at the bottom of a drowned San Francisco pond and eat your way up a living food chain.
 
 ### [▶ Play in your browser](https://bottomfeeder.vercel.app) · [⬇ Download for Windows](https://github.com/daronthedragon/scum-and-glitter/releases)
+
+**Two versions:** the [current game](https://bottomfeeder.vercel.app) in full 3D third person, and the original [top-down Alpha](https://bottomfeeder.vercel.app/alpha) ([Windows](https://github.com/daronthedragon/scum-and-glitter/releases/tag/v0.9.0)).
+
+![The Koi Temple in third person](media/updates/third-person-koi.png)
 
 [![Watch the trailer](media/trailer-thumb.jpg)](https://daronthedragon.github.io/scum-and-glitter/)
 
@@ -21,6 +25,15 @@ An isometric, dithered souls-like where you hatch as a tadpole at the bottom of 
 ## Updates
 
 Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
+
+### v0.10.0 · 22 December 2026 · "Third Person"
+- **The whole game is now in 3D third person.** The camera sits behind your tadpole and looks out into the world. Look around with the mouse and swim where you look, up and down included. It keeps itself out of walls, plants in the way fade out, and it rises out of the water with you.
+- **Fights are framed for it.** Lock on and the camera swings in behind you with the target ahead; it pulls back for wardens and packs.
+- **Aim in 3D.** The line and the tongue go where the reticle points, at any depth.
+- **The top-down game lives on as the Alpha.** Play it at [/alpha](https://bottomfeeder.vercel.app/alpha) or download [v0.9.0](https://github.com/daronthedragon/scum-and-glitter/releases/tag/v0.9.0). The overhead camera is also still in Options → Controls → Camera.
+
+![Out on the lily pads](media/updates/third-person-surface.png)
+![The Cart Graveyard](media/updates/third-person-carts.png)
 
 ### v0.9.0 · 11 December 2026 · "Smooth Water"
 - **The same game at any refresh rate.** Movement, dodges and hit-stop now play out identically at 30, 60, 144 or 165 Hz, and on uneven frame times. Your facing, the fishing line and spit globs are drawn smoothly between simulation steps instead of stepping at 60 Hz, and the camera follows the same curve at any frame rate. Turning jitter on high-refresh screens is 20 to 35 times lower.

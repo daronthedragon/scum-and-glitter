@@ -14,7 +14,7 @@ A third-person, dithered souls-like where you hatch as a tadpole at the bottom o
 
 [![Watch the trailer](media/trailer-thumb.jpg)](https://daronthedragon.github.io/scum-and-glitter/)
 
-**[▶ Watch the 59-second trailer](https://daronthedragon.github.io/scum-and-glitter/)** · [download the trailer (mp4)](media/trailer.mp4)
+**[▶ Watch the 62-second trailer](https://daronthedragon.github.io/scum-and-glitter/)** · [download the trailer (mp4)](media/trailer.mp4)
 
 ![Gameplay teaser](media/teaser.gif)
 
@@ -127,7 +127,7 @@ So you scavenge. A bottle cap becomes a helmet. A soda can becomes a shell. A ta
 - **The line.** Whip it, snag enemies, yank junk, grapple anchors, or tie two creatures together.
 - **The Hands Above.** Anglers, lures and nets. Get hooked and fight the line as the fish.
 - **A drowned city to explore.** The Duck Pond, the Storm Drain, the Sump, a koi temple, the treatment plant and the open Bay, plus secret zones, side quests, roaming merchants and one-time puzzles.
-- **Dithered isometric 3D.** Rendered at low resolution, with ordered dithering into a hand-tuned palette for every zone.
+- **Dithered 3D.** Rendered at low resolution, with ordered dithering into a hand-tuned palette for every zone.
 - **Built for every player.** Full controller support, rebindable controls, three difficulty settings, a minimap, subtitles for sound cues and colour-blind modes.
 
 | | |

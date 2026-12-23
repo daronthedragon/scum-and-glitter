@@ -26,6 +26,10 @@ A third-person, dithered souls-like where you hatch as a tadpole at the bottom o
 
 Every update ships to the [browser build](https://bottomfeeder.vercel.app) and as a new Windows installer on the [Releases page](https://github.com/daronthedragon/scum-and-glitter/releases).
 
+### v0.10.1 · 22 December 2026
+- **Fixed:** faint dark rings on screen in third person, most visible during fights.
+- **New trailer**, filmed in third person.
+
 ### v0.10.0 · 22 December 2026 · "Third Person"
 - **The whole game is now in 3D third person.** The camera sits behind your tadpole and looks out into the world. Look around with the mouse and swim where you look, up and down included. It keeps itself out of walls, plants in the way fade out, and it rises out of the water with you.
 - **Fights are framed for it.** Lock on and the camera swings in behind you with the target ahead; it pulls back for wardens and packs.
